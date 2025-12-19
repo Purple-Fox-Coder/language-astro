@@ -1,0 +1,16 @@
+# https://docs.pulsar-edit.dev/developing-for-pulsar/creating-a-grammar-modern-tree-sitter/#the-package
+
+name: 'Astro'
+scopeName: 'source.astro'
+type: 'modern-tree-sitter'
+parser: 'tree-sitter-astro'
+filetypes: [ 'astro' ]
+treeSitter:
+    grammar: 'tree-sitter/grammar.wasm'
+    highlightsQuery: 'tree-sitter/highlights.scm'
+    foldsQuery: 'tree-sitter/folds.scm'
+    indentsQuery: 'tree-sitter/indents.scm'
+comments:
+    start: '<!-- '
+    end: ' -->'
+    block: ['<!--', '-->']

@@ -1,0 +1,26 @@
+{
+  "name": "language-astro",
+  "version": "0.0.0",
+  "description": "Syntax highlighting for the Astro framework's .astro files",
+  "keywords": [
+    "language",
+    "grammar",
+    "pulsar",
+    "astro",
+    "language",
+    "framework"
+  ],
+  "repository": "https://github.com/Purple-Fox-Coder/language-astro",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.0.0 <2.0.0"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.10",
+    "web-tree-sitter": "^0.25.3",
+    "tree-sitter-astro": "git+https://github.com/virchau13/tree-sitter-astro.git"
+  },
+  "scripts": {
+    "build-parser": "tree-sitter generate && tree-sitter build-wasm"
+  }
+}

@@ -1,0 +1,6 @@
+'.source.astro':
+    'editor':
+      'commentStart': '<!-- '
+      'commentEnd': ' -->'
+      'commentDelimiters':
+          'block': ['<!--', '-->']
