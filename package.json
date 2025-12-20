@@ -2,6 +2,7 @@
   "name": "language-astro",
   "version": "0.0.0",
   "description": "Syntax highlighting for the Astro framework's .astro files",
+  "main": "lib/main",
   "keywords": [
     "language",
     "grammar",
