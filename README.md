@@ -13,6 +13,6 @@ to discuss what you would like to change.
 
 ## License
 
-See [License.md](./LICENSE.md) for more information, as thare are several MIT licenses related to this project
+See [License.md](https://github.com/Purple-Fox-Coder/language-astro/blob/main/LICENSE.md) for more information, as thare are several MIT licenses related to this project
 
 [MIT](https://choosealicense.com/licenses/mit/)
