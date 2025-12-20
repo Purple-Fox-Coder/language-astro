@@ -4,7 +4,7 @@ name: 'Astro'
 scopeName: 'source.astro'
 type: 'modern-tree-sitter'
 parser: 'tree-sitter-astro'
-filetypes: [ 'astro' ]
+fileTypes: [ 'astro' ]
 firstLineRegex: "^\s*(---|<(?!html|head|body)\w+)"
 treeSitter:
     grammar: 'tree-sitter/grammar.wasm'
