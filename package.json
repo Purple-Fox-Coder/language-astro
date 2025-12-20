@@ -1,6 +1,6 @@
 {
   "name": "language-astro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Syntax highlighting for the Astro framework's .astro files",
   "main": "lib/main",
   "keywords": [
